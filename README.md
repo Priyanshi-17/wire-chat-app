@@ -182,3 +182,28 @@ The chat logic here is UI-framework-agnostic (plain REST calls + a `socket.io-cl
 5. Close tab 2 → after ~5s, tab 1's online count drops and shows `bob` went offline.
 6. Refresh tab 1 → prior messages reload from `GET /api/messages`.
 7. Stop the backend, try sending a message → UI shows a clear error instead of hanging or crashing.
+
+
+Login screen with username input and no-password authentication.
+******
+<img width="946" height="956" alt="image" src="https://github.com/user-attachments/assets/832cabed-3200-4b15-99d1-a52d2c199dbb" />
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Real-time chat between two users with timestamps and delivered status.
+******
+<img width="687" height="910" alt="image" src="https://github.com/user-attachments/assets/0f2bd9ca-a3df-41db-93cc-f1020993b516" />
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Two browser windows showing synchronized real-time chat between two users.
+******
+<img width="1917" height="958" alt="image" src="https://github.com/user-attachments/assets/0be15378-6d16-4d33-88ae-c9130923b218" />
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Online count correctly drops to "0 others online" after a user disconnects, while their previous messages remain visible.
+******
+<img width="706" height="255" alt="image" src="https://github.com/user-attachments/assets/68430235-d2d4-41e3-a3cf-f199d443bedb" />
+
+
